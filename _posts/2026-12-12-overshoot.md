@@ -27,7 +27,9 @@ Ultimately the AI labs will mature in the way that smartphones have. Anthropic i
 
 OpenAI, being the capability leader, is still spending on R&D as though the frontier revenue growth will continue indefinitely. But for most people, they could have stopped at GPT-5 entirely, and they will find vanishingly small markets for their larger models outside of things we used to use timesharing for (e.g. large specific research projects funded by sophisticated customers, like hedge funds and research teams). 
 
-I find overshoot such a useful idea because while everyone aspires to make the best product, the product your customer wants is more likely to be akin to 'customer adequate'. Ferrari can push the limits of what a car can do, but the market for that is highly specific and niche compared to the market for a 'good enough' car that gets you to work. Same for phones, same for AI, and same for any technology. I'll share a general framework:
+I find overshoot such a useful idea because while everyone aspires to make the best product, the product your customer wants is more likely to be akin to 'customer adequate'. Ferrari can push the limits of what a car can do, but the market for that is highly specific and niche compared to the market for a 'good enough' car that gets you to work. Same for phones, same for AI, and same for any technology. 
+
+I'll share a general framework:
 
 1. A new capability, that isn't good enough yet. Limited to desperate customers with underserved needs and no alternatives.
 2. The capability becomes good enough for some use cases. The market grows, but many people dismiss it as inadequate, too expensive, too complex to use, not reliable enough, not trustworthy.
